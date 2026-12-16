@@ -1,0 +1,4 @@
+tiktoken>=0.7.0
+pydantic>=2.6
+openai>=1.40      # only needed for --live mode
+pytest>=8.0       # only needed to run the tests
